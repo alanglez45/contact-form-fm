@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="./css/normalize.css">
+  <link rel="stylesheet" href="./css/styles.css">
+  <title>Frontend Mentor | Contact form</title>
+
+</head>
+
+<body>
+
+  <form class="my-form" action="">
+    <legend>Contact Us</legend>
+    <div class="field-container">
+
+      <div class="field">
+        <label for="first_name">First Name <span>*</span></label>
+        <input type="text" id="first_name" name="firstName">
+        <p class="error-msg hide">This field is required</p>
+      </div>
+
+      <div class="field">
+        <label for="last_name">Last Name <span>*</span></label>
+        <input type="text" id="last_name" name="lastName">
+        <p class="error-msg hide">This field is required</p>
+      </div>
+
+      <div class="field">
+        <label for="email">Email Address <span>*</span></label>
+        <input type="email" id="email" name="email">
+        <p class="error-msg hide">This field is required</p>
+      </div>
+
+      <div class="field">
+        <h3>Query Type <span>*</span></h3>
+        <div class="field_radios">
+          <div class="field_radio">
+            <!-- <img src="./assets/images/icon-radio-selected.svg" alt=""> -->
+            <input type="radio" id="general_enquiry" name="queryType" value="General Enquiry">
+            <label for="general_enquiry"> General Enquiry</label>
+          </div>
+
+          <div class="field_radio">
+            <input type="radio" id="support_request" name="queryType" value="Support Request">
+            <label for="support_request">Support Request</label>
+          </div>
+        </div>
+        <p class="error-msg hide">Please select a query type</p>
+      </div>
+
+
+
+      <div class="field">
+        <label for="message">Message <span>*</span></label>
+        <textarea name="message" style="width: 100%;" id="message"></textarea>
+        <p class="error-msg hide">This field is required</p>
+      </div>
+
+      <div class="field">
+        <div class="field_checkbox">
+          <input type="checkbox" name="consent" id="consent">
+          <!-- <img src="./assets/images/icon-checkbox-check.svg" alt=""> -->
+          <label for="consent">I consent to being contacted by the team <span>*</span></label>
+        </div>
+        <p class="error-msg hide">To submit this form, please consent to being contacted</p>
+      </div>
+
+      <input class="btn-submit" type="submit" value="Submit">
+    </div>
+  </form>
+
+  <div class="success-alert hide">
+    <div>
+      <img src="./assets/images/icon-success-check.svg" alt="">
+      <h3>Message Sent!</h3>
+    </div>
+    <p>Thanks for completing the form. We'll be in touch soon.</p>
+  </div>
+
+  <!-- <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+    Coded by <a href="#">Alan Gonzalez</a>.
+  </div> -->
+  <script src="./js/app.js"></script>
+</body>
+
+</html>
